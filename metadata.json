@@ -1,0 +1,6 @@
+{
+  "name": "Migration Workflow Agent",
+  "description": "An interactive agent that designs step-by-step codebase migration plans and incrementally mutates directories across tech stacks with real-time QA verifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
